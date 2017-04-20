@@ -7,7 +7,7 @@ Please include the following information in your bug report:
 - Please include steps to reproduce the bug.
 - Include the following information:
   * Do you use **client side** or **server side** version of jPList? 
-  * Provide the details about **server side language and database** in case of server side jPList (for example, php version and **php error log**s).
+  * Provide the details about **server side language and database** in case of server side jPList (for example, php version and **php error logs**).
   * Browser name and version.
   * Browser console errors if any.
   * jPList core version.
